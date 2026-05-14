@@ -1,7 +1,5 @@
 const { Sequelize } = require("sequelize");
 
-console.log("Connecting to database...");
-
 const sequelize = new Sequelize(process.env.DATABASE_URL, {
   dialect: "postgres",
   dialectOptions: {
@@ -16,7 +14,7 @@ const sequelize = new Sequelize(process.env.DATABASE_URL, {
 const connectDB = async () => {
   try {
     await sequelize.authenticate();
-    console.log("PostgreSQL connected successfully");
+    console.log("Supabase Postgres connected successfully");
   } catch (error) {
     console.error("Database connection error:", error.message);
     process.exit(1);
