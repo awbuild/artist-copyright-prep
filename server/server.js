@@ -7,12 +7,15 @@ const Item = require("./models/Item");
 
 const app = express();
 
+// Connect to database
 connectDB().then(() => sequelize.sync());
 
+// Middleware
 app.use(helmet());
 app.use(cors());
 app.use(express.json());
 
+//Test route
 app.get("/api/test", (req, res) => {
   res.json({ message: "Backend is working!" });
 });
