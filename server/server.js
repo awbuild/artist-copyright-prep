@@ -11,6 +11,14 @@ const Project = require("./models/Project");
 const projectRoutes = require("./routes/projects");
 const Artwork = require("./models/Artwork");
 const artworkRoutes = require("./routes/artworks");
+const rateLimit = require("express-rate-limit");
+const profileRoutes = require("./routes/profile");
+
+const authLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 10,
+  message: { message: "Too many requests, please try again later" },
+});
 
 const app = express();
 
@@ -21,7 +29,10 @@ connectDB().then(() => sequelize.sync());
 app.use(helmet());
 app.use(cors());
 app.use(express.json());
-app.use("/api/auth", authRoutes);
+app.use("/api/projects", projectRoutes);
+app.use("/api/artworks", artworkRoutes);
+app.use("/api/auth", authLimiter, authRoutes);
+app.use("/api/profile", profileRoutes);
 
 //Test route
 app.get("/api/test", (req, res) => {
@@ -41,9 +52,6 @@ app.get("/api/items", async (req, res) => {
 app.get("/api/protected", auth, (req, res) => {
   res.json({ message: "You are authorized", userId: req.user.id });
 });
-
-app.use("/api/projects", projectRoutes);
-app.use("/api/artworks", artworkRoutes);
 
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
