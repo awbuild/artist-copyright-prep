@@ -26,13 +26,12 @@ const updateProfile = async (req, res) => {
       return res.status(404).json({ message: "User not found" });
     }
 
-    const { username, email } = req.body;
+    const { email } = req.body;
 
-    await user.update({ username, email });
+    await user.update({ email });
 
     res.status(200).json({
       id: user.id,
-      username: user.username,
       email: user.email,
     });
   } catch (error) {

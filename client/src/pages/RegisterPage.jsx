@@ -69,9 +69,6 @@ function RegisterPage() {
             {loading ? "Registering..." : "Register"}
           </Button>
         </Form>
-        <p className="text-center mt-3">
-          Already have an account? <Link to="/login">Login</Link>
-        </p>
       </Card>
     </Container>
   );
