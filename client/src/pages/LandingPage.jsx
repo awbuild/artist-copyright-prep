@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { Container, Button } from "react-bootstrap";
-import CostCalculator from "../components/CostCalculator";
 
 function LandingPage() {
   return (
@@ -13,7 +12,6 @@ function LandingPage() {
       <p className="text-muted">
         This app is an organizational tool, not a legal service.
       </p>
-      <CostCalculator />
       <div className="mt-4">
         <Button as={Link} to="/register" variant="primary" size="lg">
           Get Started

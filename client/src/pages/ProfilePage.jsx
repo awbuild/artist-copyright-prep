@@ -6,7 +6,6 @@ import { useNavigate } from "react-router-dom";
 function ProfilePage() {
   const { token, logout } = useAuth();
   const navigate = useNavigate();
-  const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [editing, setEditing] = useState(false);
   const [error, setError] = useState(null);
@@ -24,7 +23,6 @@ function ProfilePage() {
           setError(data.message);
           return;
         }
-        setUsername(data.username);
         setEmail(data.email);
       } catch (err) {
         setError("Failed to load profile");
@@ -48,7 +46,7 @@ function ProfilePage() {
           "Content-Type": "application/json",
           Authorization: `Bearer ${token}`,
         },
-        body: JSON.stringify({ username, email }),
+        body: JSON.stringify({ email }),
       });
 
       const data = await response.json();
@@ -86,15 +84,6 @@ function ProfilePage() {
         {editing ? (
           <Form onSubmit={handleUpdate}>
             <Form.Group className="mb-3">
-              <Form.Label>Username</Form.Label>
-              <Form.Control
-                type="text"
-                value={username}
-                onChange={(e) => setUsername(e.target.value)}
-                required
-              />
-            </Form.Group>
-            <Form.Group className="mb-3">
               <Form.Label>Email</Form.Label>
               <Form.Control
                 type="email"
@@ -117,9 +106,6 @@ function ProfilePage() {
           </Form>
         ) : (
           <div>
-            <p>
-              <strong>Username.</strong> {username}
-            </p>
             <p>
               <strong>Email.</strong> {email}
             </p>

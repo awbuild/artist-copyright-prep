@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Container, Button, Row, Col, Alert, Card } from "react-bootstrap";
 import { useAuth } from "../context/AuthContext";
-import CostCalculator from "../components/CostCalculator";
 import ProjectCard from "../components/ProjectCard";
 import ProjectForm from "../components/ProjectForm";
 import ChecklistStepper from "../components/ChecklistStepper";
@@ -91,7 +90,7 @@ function Dashboard() {
   return (
     <Container className="mt-4">
       <h2>Dashboard</h2>
-      <CostCalculator />
+
       <div className="d-flex justify-content-between align-items-center mt-4 mb-3">
         <h4>Your Projects</h4>
         {!showForm && (
