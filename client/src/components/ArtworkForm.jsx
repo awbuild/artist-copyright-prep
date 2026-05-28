@@ -19,9 +19,10 @@ function ArtworkForm({ artwork, projectId, onSuccess, onCancel }) {
     setError(null);
     setLoading(true);
 
+    const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3001";
     const url = artwork
-      ? `http://localhost:3001/api/artworks/${artwork.id}`
-      : "http://localhost:3001/api/artworks";
+      ? `${apiUrl}/api/artworks/${artwork.id}`
+      : `${apiUrl}/api/artworks`;
     const method = artwork ? "PUT" : "POST";
 
     const body = artwork

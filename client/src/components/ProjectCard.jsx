@@ -12,7 +12,8 @@ function ProjectCard({ project, onDelete, onEdit }) {
   useEffect(() => {
     const fetchArtworks = async () => {
       try {
-        const response = await fetch("http://localhost:3001/api/artworks", {
+        const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3001";
+        const response = await fetch(`${apiUrl}/api/artworks`, {
           headers: { Authorization: `Bearer ${token}` },
         });
         const data = await response.json();
@@ -45,13 +46,11 @@ function ProjectCard({ project, onDelete, onEdit }) {
 
   const handleDeleteArtwork = async (artworkId) => {
     try {
-      const response = await fetch(
-        `http://localhost:3001/api/artworks/${artworkId}`,
-        {
-          method: "DELETE",
-          headers: { Authorization: `Bearer ${token}` },
-        },
-      );
+      const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3001";
+      const response = await fetch(`${apiUrl}/api/artworks/${artworkId}`, {
+        method: "DELETE",
+        headers: { Authorization: `Bearer ${token}` },
+      });
       if (response.ok) {
         setArtworks(artworks.filter((a) => a.id !== artworkId));
       }

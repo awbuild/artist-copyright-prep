@@ -19,9 +19,10 @@ function ProjectForm({ project, onSuccess, onCancel }) {
     setError(null);
     setLoading(true);
 
+    const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3001";
     const url = project
-      ? `http://localhost:3001/api/projects/${project.id}`
-      : "http://localhost:3001/api/projects";
+      ? `${apiUrl}/api/projects/${project.id}`
+      : `${apiUrl}/api/projects`;
     const method = project ? "PUT" : "POST";
 
     try {

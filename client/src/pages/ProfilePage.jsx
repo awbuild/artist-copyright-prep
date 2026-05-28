@@ -15,7 +15,8 @@ function ProfilePage() {
   useEffect(() => {
     const fetchProfile = async () => {
       try {
-        const response = await fetch("http://localhost:3001/api/profile", {
+        const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3001";
+        const response = await fetch(`${apiUrl}/api/profile`, {
           headers: { Authorization: `Bearer ${token}` },
         });
         const data = await response.json();
@@ -40,7 +41,8 @@ function ProfilePage() {
     setSuccess(null);
 
     try {
-      const response = await fetch("http://localhost:3001/api/profile", {
+      const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3001";
+      const response = await fetch(`${apiUrl}/api/profile`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
