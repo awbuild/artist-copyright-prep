@@ -71,6 +71,9 @@ function RegisterPage() {
           </Button>
         </Form>
       </Card>
+      <p className="text-center mt-3 text-muted">
+        After registering you will be directed to login.
+      </p>
     </Container>
   );
 }
