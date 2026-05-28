@@ -27,7 +27,11 @@ connectDB().then(() => sequelize.sync());
 
 // Middleware
 app.use(helmet());
-app.use(cors());
+app.use(cors({
+    origin:
+      "https://final-project-artist-copyright-prep-task-9rri.onrender.com",
+    credentials: true,
+  }));
 app.use(express.json());
 app.use("/api/projects", projectRoutes);
 app.use("/api/artworks", artworkRoutes);
