@@ -11,15 +11,15 @@ This app is an organizational tool, not a legal service. If you choose to use th
 
 ## Tech Stack
 
-- React, Express, Node.js, PostgreSQL, Supabase, Render
+- React, Express, Node.js, PostgreSQL, Supabase and Render
 
 ## Features
 
 - Register and login
-- Create, edit, and delete copyright filing projects
-- Add, edit, and delete artwork details
-- Step by step filing checklist
-- Links to Canada, US, and Mexico copyright offices
+- Create, edit and delete copyright filing projects
+- Add, edit and delete artwork details
+- Step by step checklist
+- Links to Canada, US and Mexico copyright offices
 - Profile management
 
 ## Screenshots
@@ -51,4 +51,4 @@ Copy server/.env.example to server/.env and fill in your values. Create client/.
 
 ## Known Issues
 
-- No password reset functionality.
+- No password reset
