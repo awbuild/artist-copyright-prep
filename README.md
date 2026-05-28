@@ -37,7 +37,7 @@ This app is an organizational tool, not a legal service. If you choose to use th
 
 ![Projects](screenshots/Projects_acptm.png)
 
-![Filing Checklist Complete](screenshots/Filing Checklist Completed_acptm.png)
+![Filing Checklist Complete](screenshots/Filing%20Checklist%20Completed_acptm.png)
 
 ## Installation
 
