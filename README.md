@@ -59,3 +59,7 @@ Copy server/.env.example to server/.env and fill in your values. Create client/.
 ## Known Issues
 
 - No password reset
+- ## Known Issues
+
+- No password reset functionality.
+- First request may be slow as the free tier Render server wakes up from sleep.
