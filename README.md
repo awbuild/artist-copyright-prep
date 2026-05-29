@@ -1,4 +1,4 @@
-# Artist Copyright Prep Task Manager App
+# Artist Copyright Prep App
 
 A guided tool that walks artists through organizing their artwork information so they are ready to file a copyright registration with their country's Copyright Office. 
 
