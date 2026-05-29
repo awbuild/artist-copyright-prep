@@ -38,6 +38,10 @@ This app is an organizational tool, not a legal service. If you choose to use th
 
 ![Filing Checklist Complete](screenshots/Filing%20Checklist%20Completed_acptm.png)
 
+## Demo Video
+
+https://github.com/user-attachments/assets/25d2093d-ecca-4af4-8441-505e52cbfb3b
+
 ## Installation
 
 ```bash
