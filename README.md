@@ -59,3 +59,10 @@ Copy server/.env.example to server/.env and fill in your values. Create client/.
 
 - No password reset
 - First request may be slow as the free tier Render server wakes up from sleep.
+
+## Future Enhancements
+
+- Password reset functionality
+- Aikido security scanning
+- Save checklist progress to database
+- Email verification on registration
