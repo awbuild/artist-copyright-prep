@@ -11,11 +11,16 @@ This app is an organizational tool, not a legal service. If you choose to use th
 ## Installation
 
 git clone https://github.com/awbuild/final-project-artist-copyright-prep-task-manager.git
+
 cd final-project-artist-copyright-prep-task-manager
+
 cd client && npm install
+
 cd ../server && npm install
 
-Copy server/.env.example to server/.env and fill in your values. Create client/.env with VITE_API_URL=http://localhost:3001.
+Copy server/.env.example to server/.env and fill in your values.
+
+Create client/.env with VITE_API_URL=http://localhost:3001.
 
 ## Environment Variables
 
