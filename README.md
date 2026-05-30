@@ -18,9 +18,9 @@ This app is an organizational tool, not a legal service. If you choose to use th
 
 - cd ../server && npm install
 
-- Copy server/.env.example to server/.env and fill in your values.
+- Copy server/.env.example to server/.env and fill in your values
 
-- Create client/.env with VITE_API_URL=http://localhost:3001.
+- Create client/.env with VITE_API_URL=http://localhost:3001
 
 ## Environment Variables
 
