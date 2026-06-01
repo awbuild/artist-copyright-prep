@@ -65,6 +65,6 @@ https://github.com/user-attachments/assets/25d2093d-ecca-4af4-8441-505e52cbfb3b
 ## Future Enhancements
 
 - Password reset functionality
-- Aikido security scanning
+- Security scanning
 - Save checklist progress to database
 - Email verification on registration
