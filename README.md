@@ -36,6 +36,7 @@ This app is an organizational tool, not a legal service. If you choose to use th
 - Step by step checklist
 - Links to Canada, US and Mexico copyright offices
 - Profile management
+- No file uploads. organizes artwork information only
 
 ## Screenshots
 
