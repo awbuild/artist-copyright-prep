@@ -8,35 +8,26 @@ This app is an organizational tool, not a legal service. If you choose to use th
 
 - React, Express, Node.js, PostgreSQL, Supabase and Render
 
-## Installation
-
-1. git clone https://github.com/awbuild/final-project-artist-copyright-prep-task-manager.git
-
-2. cd final-project-artist-copyright-prep-task-manager
-
-3. cd client && npm install
-
-4. cd ../server && npm install
-
-5. Copy server/.env.example to server/.env and fill in your values
-
-6. Create client/.env with VITE_API_URL=http://localhost:3001
-
-## Environment Variables
-
-- DATABASE_URL. Supabase connection string
-- JWT_SECRET. secret key for JWT tokens
-- VITE_API_URL. backend API URL
-
 ## Features
 
 - Register and login
 - Create, edit and delete copyright filing projects
 - Add, edit and delete artwork details
-- Step by step checklist
+- Step by step filing checklist
 - Links to Canada, US and Mexico copyright offices
 - Profile management
 - No file uploads. organizes artwork information only
+
+## Demo Video
+
+https://github.com/user-attachments/assets/25d2093d-ecca-4af4-8441-505e52cbfb3b
+
+## Live Demo
+
+1. Backend API. https://final-project-artist-copyright-prep-task.onrender.com
+2. Frontend. https://final-project-artist-copyright-prep-task-9rri.onrender.com
+
+Note. Register/login requests may be slow to startup as the free tier server wakes up from sleep.
 
 ## Screenshots
 
@@ -48,19 +39,25 @@ This app is an organizational tool, not a legal service. If you choose to use th
 ![Projects](screenshots/Projects_acptm.png)
 ![Filing Checklist Complete](screenshots/Filing%20Checklist%20Completed_acptm.png)
 
-## Live Demo
+## Environment Variables
 
-- Frontend. https://final-project-artist-copyright-prep-task-9rri.onrender.com
-- Backend API. https://final-project-artist-copyright-prep-task.onrender.com
+- DATABASE_URL. Supabase connection string
+- JWT_SECRET. secret key for JWT tokens
+- VITE_API_URL. backend API URL
+
+## Installation
+
+1. Clone the repository. git clone https://github.com/awbuild/artist-copyright-prep.git
+2. Navigate to the project. cd artist-copyright-prep
+3. Install client dependencies. cd client && npm install
+4. Install server dependencies. cd ../server && npm install
+5. Copy server/.env.example to server/.env and fill in your values
+6. Create client/.env and add. VITE_API_URL=http://localhost:3001
 
 ## Known Issues
 
-- No password reset
-- First request may be slow as the free tier Render server wakes up from sleep.
-
-## Demo Video
-
-https://github.com/user-attachments/assets/25d2093d-ecca-4af4-8441-505e52cbfb3b
+- No password reset functionality
+- Register/login requests may be slow to startup as the free tier server wakes up from sleep
 
 ## Future Enhancements
 
